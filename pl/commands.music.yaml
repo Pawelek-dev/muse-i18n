@@ -180,3 +180,103 @@ volume_msg: '**Głośność ustawiona na %{volume}%, miłego słuchania, %{user}
 volume_max: '**Głośność jest już ustawiona na maksymalny poziom 100%**'
 url_no_allowed: Proszę podać tytuł utworu lub nazwę wykonawcy (nie wolno podawać
   adresów URL)
+play_track: '### %{title}'
+play_arg_source: Proszę podać prawidłową nazwę utworu/artysty!
+youtube_disabled: Obsluga YouTube jest tymczasowo niedostępna
+autoplay_disabled: Autoplay jest tymczasowo wyłączony.
+trivia_not_server: Te polecenie może być użyte wyłącznie na serwerze.
+trivia_no_voice: Musisz być na **kanale głosowym** aby zagrać w Music Trivia! 
+  Bot będzie musiał zagrać fragmenty utworów które będziesz musiał odgadnąć.
+trivia_music_playing: Muzyka aktualnie gra na tym serwerze. Zatrzymaj 
+  odtwarzanie przed rozpoczęciem gry w Music Trivia.
+trivia_active_session: Sesja gry Music Trivia trwa już na tym kanale. Zaczekaj 
+  na jej zakończenie!
+trivia_failed_start: Nie udało się rozpocząć sesji Music Trivia. Bot nie może 
+  dołączyć na kanał głosowy.
+trivia_normal_playing: Jeden z odtwarzaczy na obecnym kanale głosowym używa bota
+  do odtwarzania zwykłej muzyki. Najpierw go zatrzymaj.
+trivia_lobby_title: '# Poczekalnia Music Trivia'
+trivia_lobby_waiting: Oczekiwanie na dołączenie graczy...
+trivia_lobby_warning: Gra zostanie automatycznie anulowana w przypadku braku 
+  graczy.
+trivia_lobby_footer_multi: '-# Tryb: Wieloosobowy | Host: %{host}'
+trivia_lobby_footer_single: '-# Tryb: Jednoosobowy | Host: %{host}'
+trivia_join_btn: Dołącz do gry
+trivia_start_btn: Rozpocznij grę
+trivia_cancel_btn: Anuluj
+trivia_already_in: Już znajdujesz się w grze.
+trivia_not_same_voice: Musisz być na tym samym kanale głosowym aby dołączyć.
+trivia_joined: Dołączono do gry Trivia!
+trivia_left: Opuszczono grę Trivia.
+trivia_not_host_start: Tylko zarządca może rozpocząć grę.
+trivia_not_enough_players: Za mało graczy! Co najmniej 2 graczy jest potrzebnych
+  do gry wieloosobowej.
+trivia_starting: Rozpoczynanie gry w toku...
+trivia_not_host_cancel: Tylko zarządca może anulować rozgrywkę.
+trivia_cancelled_host: Poczekalnia Music Trivia została anulowana.
+trivia_countdown_title: '# Przygotuj się do Music Trivia!'
+trivia_countdown_desc: |-
+  **Tryb:** %{mode}
+  **Ilość rund:** %{rounds} | **Czas:** %{time}s
+  **Gatunek:** %{genre}
+
+  - Bot dołączył do Twojego kanału głosowego!
+  - Gra rozpocznie się za **%{seconds}** sekund...
+trivia_countdown_players: '-# Graczy: %{players}'
+trivia_no_questions: Nie można wygenerować wystarczającej liczby pytań. Spróbuj 
+  z innym gatunkiem lub poziomem trudności.
+trivia_round_title: '# Music Trivia Runda %{round}/%{rounds}'
+trivia_round_desc: |-
+  **Wysłuchaj aktualnie granej piosenki i zgadnij jej tytuł!**
+  Koniec za <t:%{time}:R>
+trivia_round_footer_multi: '-# %{answered}/%{total} graczy odpowiedziało | Czas: %{time}s
+  | Gatunek: %{genre}'
+trivia_round_footer_single: '-# Tryb: Jednoosobowy | Wynik: %{score} pkt | Czas: %{time}s
+  | Gatunek: %{genre}'
+trivia_skip_btn: Pomiń
+trivia_not_in_game: Nie uczestniczysz w grze!
+trivia_already_answered: Już odpowiedziałeś!
+trivia_skipped_msg: Pominąłeś tą rundę.
+trivia_cancelled_user: Anulowano sesję Trivia.
+trivia_answer_recorded: '%{emoji} Odpowiedź zapisana!'
+trivia_ended_cancelled: '**Sesja Trivia zakończona przez użytkownika.**'
+trivia_ended_disconnect: '**🔌 Sesja Trivia zakończona z powodu odłączenia bota.**'
+trivia_result_title: '# Runda %{round}/%{rounds} Wynik'
+trivia_result_correct: |-
+  **Poprawnie!**
+  **%{title}** od **%{artist}**
+
+  **+%{points} pkt** %{streak}
+  Łącznie: **%{totalPts}** pkt
+trivia_result_skipped: |-
+  **Pominięto!**
+  Odpowiedź to: **%{title}** od **%{artist}**
+
+  Łącznie: **%{totalPts}** pkt
+trivia_result_wrong: |-
+  **Źle!**
+  Poprawna odpowiedź brzmi: **%{title}** od **%{artist}**
+
+  Łącznie: **%{totalPts}** pkt
+trivia_result_timeout: |-
+  **Czas upłynął!**
+  Odpowiedź to: **%{title}** od **%{artist}**
+
+  Łącznie: **%{totalPts}** pkt
+trivia_result_next: -# Następna runda za 3s...
+trivia_final_title: '# Ostateczne wyniki Music Trivia'
+trivia_final_performance: '**Wydajność:**'
+trivia_final_correct: 'Poprawnych: **%{correct}/%{rounds}** (%{accuracy}%)'
+trivia_final_skipped: 'Pominiętych: **%{skipped}** | Po czasie: **%{timeouts}**'
+trivia_final_streak: 'Najlepsza seria: **%{streak}**'
+trivia_final_points: 'Punktów łącznie: **%{points}**'
+trivia_final_badges: '**Otrzymane nowe odznaki:**'
+trivia_view_stats_btn: Wyświetl postęp i statystyki
+trivia_final_footer: '-# Tryb: %{mode} | Ilość rund: %{rounds} | Gatunek: %{genre}'
+trivia_prev_btn: Poprz
+trivia_next_btn: Nast
+trivia_profile_not_found: Nie znaleziono profilu. Najpierw zagraj w grę!
+trivia_no_badges: -# Nie znaleziono otrzymanych odznak.
+trivia_profile_title: |-
+  # Music Trivia - Profil Gracza
+  -# <@%{user}>
