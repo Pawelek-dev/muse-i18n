@@ -280,3 +280,130 @@ trivia_no_badges: -# Nie znaleziono otrzymanych odznak.
 trivia_profile_title: |-
   # Music Trivia - Profil Gracza
   -# <@%{user}>
+trivia_profile_stats: |-
+  ## Globalne statystyki
+  **Łącznie punktów:** %{points}
+  **Rozegranych gier:** %{games} (Jednoos.: %{single} | Wieloos.: %{multi})
+  **Poprawność:** %{accuracy}% (%{correct} odgadniętych / %{missed} pudeł)
+  **Najlepsza seria:** %{streak}
+trivia_profile_achievements: '## Osiągnięcia (%{count})'
+trivia_final_player_stats: -# %{medal} <@%{userId}> — **%{points}** pkt 
+  (%{correct}/%{rounds} poprawnych)
+trivia_lobby_host_tag: 👑 Zarządca
+trivia_lobby_player_tag: 👤 Gracz
+trivia_lobby_desc: |-
+  **%{user}** organizuje sesję gry Music Trivia!
+
+  ## Gracze (%{count})
+  %{list}
+trivia_result_answer_multi: |+
+  Odpowiedź brzmiała: **%{title}** autorstwa **%{artist}**
+
+fix_title: '### Napraw połączenie audio'
+fix_desc: 'Wybierz jedną z poniższych opcji, aby rozwiązać problemy z dźwiękiem:'
+fix_option_region: Zmień region kanału głosowego, aby rozwiązać problemy z 
+  opóźnieniami.
+fix_option_reconnect: Przerywa połączenie głosowe, usuwając wszystkie utwory i 
+  zawartość kolejki, a następnie automatycznie ponownie dołącza do sesji.
+fix_option_recreate: Całkowicie resetuje i tworzy nowy odtwarzacz audio, 
+  zachowując wszystkie utwory
+fix_btn_region: Zmień region
+fix_btn_reconnect: Połącz ponownie
+fix_btn_recreate: Utwórz na nowo
+fix_region_success: |-
+  Region głosowy został zmieniony na **%{region}**.
+  Może to pomóc w rozwiązaniu problemów z opóźnieniami.
+fix_region_fail: Nie udało się zmienić regionu czatów głosowych. Spróbuj 
+  ponownie lub sprawdź uprawnienia bota.
+fix_region_no_perm: Nie mam uprawnień do **zarządzania kanałami**, żeby zmienić 
+  region głosowy!
+fix_reconnect_success: Połączenie głosowe zostało zresetowane i ponownie 
+  nawiązane! Kolejka została wyczyszczona.
+fix_reconnect_fail: Nie udało się ponownie połączyć z kanałem głosowym. Spróbuj 
+  ponownie.
+fix_recreate_success: |-
+  Postać została pomyślnie odtworzona!
+  Możesz teraz użyć %{play}, aby rozpocząć grę.
+fix_recreate_fail: Nie udało się odtworzyć odtwarzacza. Spróbuj ponownie.
+fix_no_player: Nie ma żadnego aktywnego odtwarzacza, którego można by naprawić!
+fix_no_voice: Aby skorzystać z tej funkcji, musisz znajdować się w kanale 
+  głosowym!
+fix_no_bot_voice: Bot aktualnie nie znajduje się na kanale głosowym!
+fix_no_permission: Tylko osoba wywołująca komendę może używać przycisków.
+spotify_integration_title: '### Integracja Spotify'
+spotify_integration_desc: Połącz swoje konto Spotify, aby uzyskać dostęp do 
+  swoich list odtwarzania i odtwarzać je bezpośrednio za pośrednictwem bota.
+spotify_integration_help_title: '### Co możesz zrobić?'
+spotify_integration_help_desc: |-
+  • Przeglądaj swoje publiczne playlisty Spotify
+  • Dodawaj całe playlisty do kolejki bezpośrednio z Discorda
+spotify_connect_title: '### Połącz swoje konto'
+spotify_connect_desc: -# Połącz swoje konto Spotify poprzez panel aby korzystać 
+  z funkcji playlist
+spotify_connect_btn: Połącz Spotify
+spotify_dashboard_title: '### Panel Spotify'
+spotify_dashboard_desc: Twoje konto Spotify zostało połączone i jest gotowe do 
+  użycia!
+spotify_dashboard_account_title: '### Szczegóły konta:'
+spotify_dashboard_account_details: |-
+  • Nazwa użytkownika: **%{displayName}**
+  • Playlist: **%{totalPlaylists}**
+spotify_manage_title: '### Zarządzaj playlistami'
+spotify_manage_desc: -# Przeglądaj i kolejkuj swoje playlisty ze Spotify
+spotify_manage_btn: Wyświetl playlisty
+spotify_unlink_title: '### Odłącz swoje konto'
+spotify_unlink_desc: -# Odłącz swoje konto Spotify naciskając ten przycisk
+spotify_unlink_btn: Odłącz konto
+spotify_unlink_success_title: '### Konto Spotify odłączone'
+spotify_unlink_success_desc: Twoje konto Spotify zostało pomyślnie odłączone.
+spotify_playlist_title: '### Twoje playlisty ze Spotify'
+spotify_playlist_desc: -# Znaleziono %{count} playlist gotowych do 
+  zakolejkowania! Naciśnij przycisk odtwarzania by dodać je do swojej kolejki.
+spotify_playlist_tracks: '%{count} utworów'
+spotify_playlist_no_public: Nie znaleziono żadnych publicznych playlist 
+  powiązanych z Twoim kontem. Upewnij się że Twoje playlisty są dostępne 
+  publicznie.
+spotify_playlist_not_found: ❌ Nie znaleziono playlisty lub jest ona 
+  nieprawidłowa.
+spotify_no_voice: ❌ Musisz być na kanale głosowym by odtwarzać muzykę.
+spotify_not_same_voice: ❌ Musisz być na tym samym kanale głosowym co ja
+spotify_player_failed: ❌ Nie można utworzyć odtwarzacza. Spróbuj ponownie 
+  później.
+spotify_no_tracks_title: '### Nie znaleziono utworów'
+spotify_no_tracks_desc: Nie znaleziono utworów do odtworzenia z tej playlisty.
+spotify_queued_title: '### Playlista zakolejkowana'
+spotify_queued_desc: Dodano **%{added}** utworów z playlisty **%{playlist}** do 
+  kolejki.
+spotify_queue_failed_title: '### Błąd kolejki'
+spotify_queue_failed_desc: Nie udało się dodać żadnych utworów z tej listy 
+  odtwarzania do kolejki.
+spotify_not_owner: ❌ Nie masz dostępu do tej sesji. Tylko osoba, która 
+  uruchomiła to polecenie, może z nią współpracować.
+spotify_btn_back: ◀ Wstecz
+spotify_btn_prev: Poprzedni
+spotify_btn_next: Następny
+radio_fetch_countries_error: Nie udało się pobrać listy krajowych stacji 
+  radiowych z serwera.
+radio_no_countries: Nie znaleziono krajów.
+radio_global_title: '## 📻 Globalne Radio'
+radio_global_desc: |-
+  Witamy w odtwarzaczu Globalnego Radia!
+  Proszę wybrać kraj z menu poniżej aby wyświetlić listę popularnych stacji radiowych.
+
+  -# 🌍 Wyświetanie strony %{page} z %{totalPages}
+radio_stations_count: 📻 %{count} dostępnych stacji
+radio_select_country: Wybierz kraj...
+radio_prev: Poprzednia
+radio_next: Następna
+radio_country_title: '## 📻 Stacje radiowe w %{country}'
+radio_country_desc: |-
+  Naciśnij przycisk Play button aby posłuchać stacji radiowej.
+
+  -# 📑 Strona %{page} z %{totalPages}
+radio_play_btn: ▶ Odtwórz
+radio_back_btn: Wstecz
+radio_no_stations: Nie znaleziono żadnych stacji dla tego kraju.
+radio_fetch_stations_error: Nie udało się pobrać stacji.
+radio_offline: Nie udało się ustabilizować połączenia ze strumieniem radia.
+radio_now_playing: 'Teraz odtwarzane radio: **%{station}**'
+radio_error_playing: Podczas odtwarzania radia wystąpił błąd.
